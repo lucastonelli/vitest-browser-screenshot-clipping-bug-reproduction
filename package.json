@@ -1,10 +1,10 @@
 {
   "devDependencies": {
+    "@testing-library/react": "^16.3.2",
     "@types/react": "^19.2.15",
     "@vitejs/plugin-react": "^4.7.0",
-    "@vitest/browser-playwright": "^4.1.7",
-    "typescript": "^6.0.3",
-    "vitest-browser-react": "^2.2.0"
+    "@vitest/browser-playwright": "^5.0.0-beta.3",
+    "typescript": "^6.0.3"
   },
   "scripts": {
     "test": "vitest run"
